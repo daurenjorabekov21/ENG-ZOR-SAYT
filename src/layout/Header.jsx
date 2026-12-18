@@ -1,0 +1,37 @@
+import { Link } from 'react-router-dom'
+import header_img from "../assets/img/header_img.png"
+import header_img_1 from "../assets/img/header_img_1.png"
+import yurak from "../assets/img/yurak.png"
+import korzinka from "../assets/img/korzinka.png"
+export default function Header() {
+    return (
+        <header className="header">
+
+            <div className="container">
+                <div className="header_block">
+                    <div className='header_box'>
+                        <img src={header_img} alt="" />
+                        <h3 className='header_title'>Алматы</h3>
+                        <input className='header_input' type="text" placeholder='Поиск по товарам' />
+                        <div className='header_box_3'>
+                            <img src={header_img_1} alt="" />
+                            <img className='yurak' src={yurak} alt="" />
+                            <img className='yurak' src={korzinka} alt="" />
+                        </div>
+                    </div>
+                    <div className='nav'>
+                        <Link to="/">HOME</Link>
+                        <Link to="/about">ABOUT</Link>
+                        <Link to="/contact">CONTACT</Link>
+                        <Link to="/lorem">LOREM</Link>
+                        <Link to="/">HOME</Link>
+                        <Link to="/about">ABOUT</Link>
+                        <Link to="/custombutton">CONTACT</Link>
+                    </div>
+                </div>
+
+
+            </div>
+        </header>
+    )
+}
