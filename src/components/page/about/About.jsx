@@ -74,7 +74,7 @@ export default function About() {
                   <div className="about_box" key={item.id}>
                     <div className="about_top">
                       <button className="about_btn">Новинки</button>
-                      <img className="about_heart" src={yurak} alt="sevimli" />
+                      
                     </div>
 
                     <Link to="/contact">
@@ -93,7 +93,7 @@ export default function About() {
                   <div className="about_box" key={item.id}>
                     <div className="about_top">
                       <button className="about_btn">Новинки</button>
-                      <img className="about_heart" src={yurak} alt="sevimli" />
+                      
                     </div>
 
                     <Link to="/contact">
@@ -114,7 +114,7 @@ export default function About() {
                   <div className="about_box" key={item.id}>
                     <div className="about_top">
                       <button className="about_btn">Новинки</button>
-                      <img className="about_heart" src={yurak} alt="sevimli" />
+                      
                     </div>
 
                     <Link to="/contact">

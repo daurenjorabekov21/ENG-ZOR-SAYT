@@ -6,6 +6,7 @@ import Footer from '../footer/Footer'
 import { data } from '../../data/data'
 import { Link } from 'react-router-dom'
 
+
 export default function Home() {
   return (
     <div>
@@ -32,7 +33,6 @@ export default function Home() {
               <div className="about_box_1" key={item.id}>
                 <div className="about_top">
                   <button className="about_btn">Новинки</button>
-                  <img className="about_heart" src={yurak} alt="sevimli" />
                 </div>
 
                 <Link to="/contact">
@@ -51,7 +51,6 @@ export default function Home() {
               <div className="about_box_1" key={item.id}>
                 <div className="about_top">
                   <button className="about_btn">Новинки</button>
-                  <img className="about_heart" src={yurak} alt="sevimli" />
                 </div>
 
                 <Link to="/contact">
@@ -70,7 +69,7 @@ export default function Home() {
               <div className="about_box" key={item.id}>
                 <div className="about_top">
                   <button className="about_btn">Новинки</button>
-                  <img className="about_heart" src={yurak} alt="sevimli" />
+
                 </div>
 
                 <Link to="/contact">
@@ -91,7 +90,7 @@ export default function Home() {
               <div className="about_box" key={item.id}>
                 <div className="about_top">
                   <button className="about_btn">Новинки</button>
-                  <img className="about_heart" src={yurak} alt="sevimli" />
+
                 </div>
 
                 <Link to="/contact">

@@ -20,18 +20,18 @@ export default function Header() {
                         </div>
                     </div>
                     <div className='nav'>
-                        <Link to="/">HOME</Link>
-                        <Link to="/about">ABOUT</Link>
-                        <Link to="/contact">CONTACT</Link>
+                        <Link className='header_title_1' to="/">HOME</Link>
+                        <Link className='header_title_1' to="/about">ABOUT</Link>
+                        <Link className='header_title_1' to="/contact">CONTACT</Link>
                     </div>
-                          <div className='nav_1'>
-                        <Link to="/">HOME</Link>
-                        <Link to="/about">ABOUT</Link>
-                        <Link to="/contact">CONTACT</Link>
-                        <Link to="/lorem">LOREM</Link>
-                        <Link to="/">HOME</Link>
-                        <Link to="/about">ABOUT</Link>
-                        <Link to="/custombutton">CONTACT</Link>
+                    <div className='nav_1'>
+                        <Link className='header_title_1' to="/">HOME</Link>
+                        <Link className='header_title_1' to="/about">ABOUT</Link>
+                        <Link className='header_title_1' to="/contact">CONTACT</Link>
+                        <Link className='header_title_1' to="/lorem">LOREM</Link>
+                        <Link className='header_title_1' to="/">HOME</Link>
+                        <Link className='header_title_1' to="/about">ABOUT</Link>
+                        <Link className='header_title_1' to="/custombutton">CONTACT</Link>
                     </div>
                 </div>
 
