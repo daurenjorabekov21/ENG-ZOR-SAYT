@@ -208,6 +208,21 @@ a {
   padding-right: 20px;
   color: black;
   margin-bottom: 50px;
+  display: none;
+}
+
+.nav_1 {
+  width: 1170px;
+  height: 78px;
+  background: #f9f9f9;
+  padding-top: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-right: 20px;
+  color: black;
+  margin-bottom: 50px;
 }
 
 .about_title {
@@ -323,8 +338,9 @@ a {
 .hero_12020_1 {
   display: flex;
   align-items: center;
-  gap: 10px;
+  justify-content: center;
   flex-wrap: wrap;
+  gap: 30px;
 }
 
 .about_title_2 {
@@ -349,7 +365,9 @@ a {
 }
 
 @media (max-width: 1440px) {
-  .nav {
+
+
+  .nav_1 {
     display: none;
   }
 
@@ -570,7 +588,7 @@ a {
 
 @media (max-width:617px) {
   .hero_img_4 {
-    width: 100px;
+    width: 250px;
     height: 200px;
   }
 }
@@ -579,6 +597,9 @@ a {
   .hero_img_4 {
     width: 220px;
   }
+
+
+
 }
 
 @media (max-width:620px) {
@@ -602,5 +623,21 @@ a {
 @media (max-width:850px) {
   .about_box_1 {
     display: none;
+  }
+}
+
+@media (max-width:380px) {
+  .nav {
+    width: 350px;
+    display: block;
+    background: #f9f9f9;
+    padding-top: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: black;
+    margin-bottom: 50px;
   }
 }
