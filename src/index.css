@@ -338,8 +338,8 @@ a {
 }
 
 .hero_img_4 {
-  width: 506px;
-  height: 376px;
+  width: 216px;
+  height: 276px;
 }
 
 .about {
@@ -661,7 +661,7 @@ a {
 }
 
 .about_box_1 {
-  width: 23%;
+  margin-bottom: 50px;
 }
 
 .contact_contact_hero {
@@ -746,10 +746,22 @@ a {
   background: #fff;
   display: block;
 }
-
+@media (max-width:1239px) {
+  .about_box_1{
+    width: 220px;
+    margin-left: -590px;
+  }
+  
+}
+.hero_img_4{
+  width: 180px;
+}
 @media (max-width:1181px) {
   .hero_2_box_box_box {
     display: none;
+  }
+  .hero_12020_1{
+    flex-wrap: wrap;
   }
 
   .about_box_101010010101010012 {
@@ -788,7 +800,9 @@ a {
     height: 28px;
   }
 
-  .about_box_1 {}
+  .about_box_1 {
+
+  }
 
   .hero_btn_1 {
     display: block;

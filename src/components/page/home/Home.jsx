@@ -1,11 +1,8 @@
 import React from 'react'
 import CustomButton from '../../custom/CustomButton'
 import hero_img from "../../../assets/img/hero_img.png"
-import yurak from "../../../assets/img/yurak.png"
-import Footer from '../footer/Footer'
 import { data } from '../../data/data'
 import { Link } from 'react-router-dom'
-
 
 export default function Home() {
   return (
@@ -28,8 +25,9 @@ export default function Home() {
       <section className="about">
         <div className="container">
           <h2 className="about_title">Новинки</h2>
+
           {data.map((item) => (
-            <div className='hero_12020_1'>
+            <div className='hero_12020_111111'>
               <div className="about_box" key={item.id}>
                 <div className="about_top">
                   <button className="about_btn">Новинки</button>
@@ -88,7 +86,6 @@ export default function Home() {
                 <p className="about_price">{item.price}</p>
               </div>
 
-
               <div className="about_box" key={item.id}>
                 <div className="about_top">
                   <button className="about_btn">Новинки</button>
@@ -108,11 +105,15 @@ export default function Home() {
                 <p className="about_text">Размер: {item.size}</p>
                 <p className="about_price">{item.price}</p>
               </div>
+
+
+
             </div>
 
           ))}
         </div>
-      </section >
-    </div >
+      </section>
+
+    </div>
   )
 }
