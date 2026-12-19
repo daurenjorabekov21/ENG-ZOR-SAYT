@@ -39,18 +39,12 @@ export default function Contact() {
                                         src={hero_img}
                                         alt="1-rasm"
                                     />
-                                    <div>
-                                        <h1 className='contact_hero_title_12'>Размер: 160x230 см</h1>
-                                        <div className='contact_hero_box_4'>
-                                            <h1 className='contact_hero_title_2'>160.000</h1>
-                                            <h1 className='contact_hero_title_10'>13.333</h1>
-
-                                        </div>
+                                    <div className='contact_hero_box_4'>
+                                        <h1 className='contact_hero_title_2'>160.000</h1>
+                                        <h1 className='contact_hero_title_10'>13.333</h1>
                                     </div>
-
-
+                                  
                                 </div>
-
                             </div>
                         </div>
                     </div>

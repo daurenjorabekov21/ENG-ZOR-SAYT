@@ -27,153 +27,91 @@ export default function Home() {
       <section className="about">
         <div className="container">
           <h2 className="about_title">Новинки</h2>
+          {data.map((item) => (
+            <div className='hero_12020_1'>
+              <div className="about_box_1" key={item.id}>
+                <div className="about_top">
+                  <button className="about_btn">Новинки</button>
+                  <img className="about_heart" src={yurak} alt="sevimli" />
+                </div>
 
-          <div className='hero_12020'>
-            <div className="about_box">
-              <div className="about_top">
-                <button className="about_btn">Новинки</button>
-                <img className="about_heart" src={yurak} alt="sevimli" />
+                <Link to="/contact">
+                  <CustomButton
+                    className="hero_img_4"
+                    variant="first"
+                    src={hero_img}
+                    alt={item.title}
+                  />
+                  <h3 className="about_title_2">{item.title}</h3>
+                </Link>
+
+                <p className="about_text">Размер: {item.size}</p>
+                <p className="about_price">{item.price}</p>
+              </div>
+              <div className="about_box_1" key={item.id}>
+                <div className="about_top">
+                  <button className="about_btn">Новинки</button>
+                  <img className="about_heart" src={yurak} alt="sevimli" />
+                </div>
+
+                <Link to="/contact">
+                  <CustomButton
+                    className="hero_img_4"
+                    variant="first"
+                    src={hero_img}
+                    alt={item.title}
+                  />
+                  <h3 className="about_title_2">{item.title}</h3>
+                </Link>
+
+                <p className="about_text">Размер: {item.size}</p>
+                <p className="about_price">{item.price}</p>
+              </div>
+              <div className="about_box" key={item.id}>
+                <div className="about_top">
+                  <button className="about_btn">Новинки</button>
+                  <img className="about_heart" src={yurak} alt="sevimli" />
+                </div>
+
+                <Link to="/contact">
+                  <CustomButton
+                    className="hero_img_4"
+                    variant="first"
+                    src={hero_img}
+                    alt={item.title}
+                  />
+                  <h3 className="about_title_2">{item.title}</h3>
+                </Link>
+
+                <p className="about_text">Размер: {item.size}</p>
+                <p className="about_price">{item.price}</p>
               </div>
 
-              <CustomButton
-                className="hero_img_4"
-                variant="first"
-                src={hero_img}
-                alt="1-rasm"
-              />
 
-              <h3 className="about_title_2">Aster Q893A LVIZON</h3>
-              <p className="about_text">Размер: 60x100</p>
-              <p className="about_price">160.000 T</p>
-            </div>
-            <div className="about_box">
-              <div className="about_top">
-                <button className="about_btn">Новинки</button>
-                <img className="about_heart" src={yurak} alt="sevimli" />
+              <div className="about_box" key={item.id}>
+                <div className="about_top">
+                  <button className="about_btn">Новинки</button>
+                  <img className="about_heart" src={yurak} alt="sevimli" />
+                </div>
+
+                <Link to="/contact">
+                  <CustomButton
+                    className="hero_img_4"
+                    variant="first"
+                    src={hero_img}
+                    alt={item.title}
+                  />
+                  <h3 className="about_title_2">{item.title}</h3>
+                </Link>
+
+                <p className="about_text">Размер: {item.size}</p>
+                <p className="about_price">{item.price}</p>
               </div>
-
-              <CustomButton
-                className="hero_img_4"
-                variant="first"
-                src={hero_img}
-                alt="1-rasm"
-              />
-
-              <h3 className="about_title_2">Aster Q893A LVIZON</h3>
-              <p className="about_text">Размер: 60x100</p>
-              <p className="about_price">160.000 T</p>
             </div>
-            <div className="about_box">
-              <div className="about_top">
-                <button className="about_btn">Новинки</button>
-                <img className="about_heart" src={yurak} alt="sevimli" />
-              </div>
 
-              <CustomButton
-                className="hero_img_4"
-                variant="first"
-                src={hero_img}
-                alt="1-rasm"
-              />
-
-              <h3 className="about_title_2">Aster Q893A LVIZON</h3>
-              <p className="about_text">Размер: 60x100</p>
-              <p className="about_price">160.000 T</p>
-            </div>
-            <div className="about_box">
-              <div className="about_top">
-                <button className="about_btn">Новинки</button>
-                <img className="about_heart" src={yurak} alt="sevimli" />
-              </div>
-
-              <CustomButton
-                className="hero_img_4"
-                variant="first"
-                src={hero_img}
-                alt="1-rasm"
-              />
-
-              <h3 className="about_title_2">Aster Q893A LVIZON</h3>
-              <p className="about_text">Размер: 60x100</p>
-              <p className="about_price">160.000 T</p>
-            </div>
-            <div className="about_box">
-              <div className="about_top">
-                <button className="about_btn">Новинки</button>
-                <img className="about_heart" src={yurak} alt="sevimli" />
-              </div>
-
-              <CustomButton
-                className="hero_img_4"
-                variant="first"
-                src={hero_img}
-                alt="1-rasm"
-              />
-
-              <h3 className="about_title_2">Aster Q893A LVIZON</h3>
-              <p className="about_text">Размер: 60x100</p>
-              <p className="about_price">160.000 T</p>
-            </div>
-            <div className="about_box">
-              <div className="about_top">
-                <button className="about_btn">Новинки</button>
-                <img className="about_heart" src={yurak} alt="sevimli" />
-              </div>
-
-              <CustomButton
-                className="hero_img_4"
-                variant="first"
-                src={hero_img}
-                alt="1-rasm"
-              />
-
-              <h3 className="about_title_2">Aster Q893A LVIZON</h3>
-              <p className="about_text">Размер: 60x100</p>
-              <p className="about_price">160.000 T</p>
-            </div>
-            <div className="about_box">
-              <div className="about_top">
-                <button className="about_btn">Новинки</button>
-                <img className="about_heart" src={yurak} alt="sevimli" />
-              </div>
-
-              <CustomButton
-                className="hero_img_4"
-                variant="first"
-                src={hero_img}
-                alt="1-rasm"
-              />
-
-              <h3 className="about_title_2">Aster Q893A LVIZON</h3>
-              <p className="about_text">Размер: 60x100</p>
-              <p className="about_price">160.000 T</p>
-            </div>
-            <div className="about_box">
-              <div className="about_top">
-                <button className="about_btn">Новинки</button>
-                <img className="about_heart" src={yurak} alt="sevimli" />
-              </div>
-
-              <CustomButton
-                className="hero_img_4"
-                variant="first"
-                src={hero_img}
-                alt="1-rasm"
-              />
-
-              <h3 className="about_title_2">Aster Q893A LVIZON</h3>
-              <p className="about_text">Размер: 60x100</p>
-              <p className="about_price">160.000 T</p>
-            </div>
-          </div>
+          ))}
         </div>
-      </section>
-
-      {data.map((item) => (
-        <Link to={`/detail/${item.id}`} key={item.id}>
-          <h1>{item.title}</h1>
-        </Link>
-      ))}
-    </div>
+      </section >
+    </div >
   )
 }
