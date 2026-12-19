@@ -34,7 +34,6 @@ export default function Contact() {
                                         src={hero_img}
                                         alt="1-rasm"
                                     />
-
                                 </div>
                                 <div className='contact_hero_box_3'>
                                     <CustomButton
@@ -69,11 +68,11 @@ export default function Contact() {
                             </div>
                             <h1 className='hero_contact_title'>Вам может понравиться</h1>
                             {data.map((item) => (
-                                <div className='hero_12020_1'>
-                                    <div className="about_box_1" key={item.id}>
+                                <div className='hero_12020_111111'>
+                                    <div className="about_box" key={item.id}>
                                         <div className="about_top">
                                             <button className="about_btn">Новинки</button>
-                                            <img className="about_heart" src={yurak} alt="sevimli" />
+
                                         </div>
 
                                         <Link to="/contact">
@@ -89,10 +88,10 @@ export default function Contact() {
                                         <p className="about_text">Размер: {item.size}</p>
                                         <p className="about_price">{item.price}</p>
                                     </div>
-                                    <div className="about_box_1" key={item.id}>
+                                       <div className="about_box" key={item.id}>
                                         <div className="about_top">
                                             <button className="about_btn">Новинки</button>
-                                            <img className="about_heart" src={yurak} alt="sevimli" />
+
                                         </div>
 
                                         <Link to="/contact">
@@ -111,6 +110,7 @@ export default function Contact() {
                                     <div className="about_box" key={item.id}>
                                         <div className="about_top">
                                             <button className="about_btn">Новинки</button>
+
                                         </div>
 
                                         <Link to="/contact">
@@ -126,7 +126,31 @@ export default function Contact() {
                                         <p className="about_text">Размер: {item.size}</p>
                                         <p className="about_price">{item.price}</p>
                                     </div>
+
+                                    <div className="about_box" key={item.id}>
+                                        <div className="about_top">
+                                            <button className="about_btn">Новинки</button>
+
+                                        </div>
+
+                                        <Link to="/contact">
+                                            <CustomButton
+                                                className="hero_img_4"
+                                                variant="first"
+                                                src={hero_img}
+                                                alt={item.title}
+                                            />
+                                            <h3 className="about_title_2">{item.title}</h3>
+                                        </Link>
+
+                                        <p className="about_text">Размер: {item.size}</p>
+                                        <p className="about_price">{item.price}</p>
+                                    </div>
+                                    
+
+
                                 </div>
+
                             ))}
                         </div>
                     </div>

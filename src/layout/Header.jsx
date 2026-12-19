@@ -23,15 +23,13 @@ export default function Header() {
                         <Link className='header_title_1' to="/">HOME</Link>
                         <Link className='header_title_1' to="/about">ABOUT</Link>
                         <Link className='header_title_1' to="/contact">CONTACT</Link>
+                        <Link className='header_title_1' to="/cart">Cart</Link>
                     </div>
                     <div className='nav_1'>
                         <Link className='header_title_1' to="/">HOME</Link>
                         <Link className='header_title_1' to="/about">ABOUT</Link>
                         <Link className='header_title_1' to="/contact">CONTACT</Link>
-                        <Link className='header_title_1' to="/lorem">LOREM</Link>
-                        <Link className='header_title_1' to="/">HOME</Link>
-                        <Link className='header_title_1' to="/about">ABOUT</Link>
-                        <Link className='header_title_1' to="/custombutton">CONTACT</Link>
+                        <Link className='header_title_1' to="/cart">Cart</Link>
                     </div>
                 </div>
 

@@ -30,9 +30,10 @@ export default function Home() {
           <h2 className="about_title">Новинки</h2>
           {data.map((item) => (
             <div className='hero_12020_1'>
-              <div className="about_box_1" key={item.id}>
+              <div className="about_box" key={item.id}>
                 <div className="about_top">
                   <button className="about_btn">Новинки</button>
+
                 </div>
 
                 <Link to="/contact">
@@ -48,9 +49,10 @@ export default function Home() {
                 <p className="about_text">Размер: {item.size}</p>
                 <p className="about_price">{item.price}</p>
               </div>
-              <div className="about_box_1" key={item.id}>
+              <div className="about_box" key={item.id}>
                 <div className="about_top">
                   <button className="about_btn">Новинки</button>
+
                 </div>
 
                 <Link to="/contact">

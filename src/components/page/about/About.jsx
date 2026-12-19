@@ -2,9 +2,9 @@ import hero_2_img from "../../../assets/img/hero_2_img.png"
 import hero_2_img_1 from "../../../assets/svg/hero_2_img_1.svg"
 import hero_img from "../../../assets/img/hero_img.png"
 import yurak from "../../../assets/img/yurak.png"
+import CustomButton from '../../custom/CustomButton'
 import { data } from '../../data/data'
 import { Link } from 'react-router-dom'
-import CustomButton from '../../custom/CustomButton'
 export default function About() {
   return (
     <div>
@@ -70,35 +70,16 @@ export default function About() {
 
               </h1>
               {data.map((item) => (
-                <div className='hero_12020'>
-                  <div className="about_box" key={item.id}>
+                <div className='hero_12020_1'>
+                  <div className="about_box_101010010101010012" key={item.id}>
                     <div className="about_top">
                       <button className="about_btn">Новинки</button>
-                      
+
                     </div>
 
                     <Link to="/contact">
                       <CustomButton
-                        className="hero_img_4"
-                        variant="first"
-                        src={hero_img}
-                        alt={item.title}
-                      />
-                      <h3 className="about_title_2">{item.title}</h3>
-                    </Link>
-
-                    <p className="about_text">Размер: {item.size}</p>
-                    <p className="about_price">{item.price}</p>
-                  </div>
-                  <div className="about_box" key={item.id}>
-                    <div className="about_top">
-                      <button className="about_btn">Новинки</button>
-                      
-                    </div>
-
-                    <Link to="/contact">
-                      <CustomButton
-                        className="hero_img_4"
+                        className="hero_img_5"
                         variant="first"
                         src={hero_img}
                         alt={item.title}
@@ -110,16 +91,34 @@ export default function About() {
                     <p className="about_price">{item.price}</p>
                   </div>
 
-
-                  <div className="about_box" key={item.id}>
+                  <div className="about_box_101010010101010012" key={item.id}>
                     <div className="about_top">
                       <button className="about_btn">Новинки</button>
-                      
+
                     </div>
 
                     <Link to="/contact">
                       <CustomButton
-                        className="hero_img_4"
+                        className="hero_img_5"
+                        variant="first"
+                        src={hero_img}
+                        alt={item.title}
+                      />
+                      <h3 className="about_title_2">{item.title}</h3>
+                    </Link>
+
+                    <p className="about_text">Размер: {item.size}</p>
+                    <p className="about_price">{item.price}</p>
+                  </div>
+                  <div className="about_box_101010010101010012" key={item.id}>
+                    <div className="about_top">
+                      <button className="about_btn">Новинки</button>
+
+                    </div>
+
+                    <Link to="/contact">
+                      <CustomButton
+                        className="hero_img_5"
                         variant="first"
                         src={hero_img}
                         alt={item.title}
@@ -131,6 +130,7 @@ export default function About() {
                     <p className="about_price">{item.price}</p>
                   </div>
                   
+
                 </div>
 
               ))}
