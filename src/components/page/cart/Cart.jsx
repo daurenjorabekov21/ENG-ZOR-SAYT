@@ -26,8 +26,24 @@ export default function Cart() {
                     Итог
                   </h1>
                 </div>
-                <div>
-            
+                <div className='cart_box_01'>
+                  <div className='cart_box'>
+                    <CustomButton
+                      className="hero_img_11111_111"
+                      variant="first"
+                      src={hero_img}
+                      alt="1-rasm"
+                    />
+                    <div>
+                      <h1 className='hero_cart_tite_text'>Elexus Semerkant <br />
+                        1763 Coken Orta Beige</h1>
+                      <p className='cart_title_text'>Код товара: BAL733 </p>
+                      <button className='hero_btn_title'>
+                        Частями по 13.333 Т / мес
+                      </button>
+                    </div>
+                    <h1 className='hero_cart_elnur_legenda'>163.000 </h1>
+                  </div>
                 </div>
               </div>
             </div>
